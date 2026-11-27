@@ -1,0 +1,53 @@
+body{
+  text-align: center;
+  background: #FFFFFF;
+}
+li {
+  list-style-type: circle;
+  margin: 10px;
+}
+a {
+  font-weight:bold;
+}
+
+p {
+  color: white;
+  background-color: lightsalmon;
+}
+span{
+  color:black;
+  background-color: white;
+}
+
+h1{
+  color: #DB8A8D ;
+}
+
+/* テーブル */
+table {
+  width: 500px;
+  margin-inline: auto;
+  border-spacing: 0;
+  border-collapse: collapse;
+  border: solid 2px #f1d3d5;
+  min-width: 10%;
+}
+tr {
+  background-color: #F4DEDF;
+}
+tr:nth-child(2n) {
+  background-color: white;
+}
+th {
+  background: var(--theme-color);
+}
+th, td {
+  border: solid 1px #f0f0f0;
+  padding: 0.5rem;
+}
+
+/* 画像たち */
+.images{
+display: flex;
+justify-content: center;
+}
